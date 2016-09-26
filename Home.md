@@ -9,4 +9,6 @@ You will need to change the token on line 13 in the kobo-data provider (/app/pro
 Find the token at:  https://kc.kobotoolbox.org/[yourusername]/api-token
 (make sure you are already logged in to your account) 
 
-2. 
+2. Will the app work offline?
+
+3. Why won't it load my csv search function?
