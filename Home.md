@@ -1,0 +1,12 @@
+# Troubleshooting/FAQs
+
+**1. How do I change default kobo account accessed?**
+
+You will need to change the token on line 13 in the kobo-data provider (/app/providers/kobo-api/kobo-api.ts) to your own unique token identifier.
+ 
+    apiToken:string='[my-api-token]'
+
+Find the token at:  https://kc.kobotoolbox.org/[yourusername]/api-token
+(make sure you are already logged in to your account) 
+
+2. 
