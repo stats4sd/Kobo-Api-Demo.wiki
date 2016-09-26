@@ -11,6 +11,10 @@ Find the token at:  https://kc.kobotoolbox.org/[yourusername]/api-token
 
 2. Will the app work offline?
 
+3. How do I deploy the app to the appstore
+
+Change xml. Follow guidelines at ... 
+
 3. Why won't it load my csv search function?
 
 4. Who is Statistics For Sustainable Development?
